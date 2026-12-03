@@ -12,4 +12,28 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://bcintgroup.com/pl/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bcintgroup.com/"/>
   </url>
+  <url>
+    <loc>https://bcintgroup.com/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bcintgroup.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://bcintgroup.com/pl/regulamin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bcintgroup.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://bcintgroup.com/pl/regulamin/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bcintgroup.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://bcintgroup.com/pl/regulamin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bcintgroup.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://bcintgroup.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bcintgroup.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://bcintgroup.com/pl/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bcintgroup.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://bcintgroup.com/pl/polityka-prywatnosci/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bcintgroup.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://bcintgroup.com/pl/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bcintgroup.com/privacy/"/>
+  </url>
 </urlset>

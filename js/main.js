@@ -101,7 +101,9 @@
   /* ------------------------------------------------------------------
    * Shared scene code (demo-card timelines + globe)
    * ------------------------------------------------------------------ */
-  var cfg = JSON.parse(doc.getElementById('scene-config').textContent);
+  var cfgEl = doc.getElementById('scene-config');
+  if (!cfgEl) return; // pages without animated scenes (e.g. legal pages)
+  var cfg = JSON.parse(cfgEl.textContent);
   var L = cfg.labels;
 
   function Scene(props) { this.props = props; }

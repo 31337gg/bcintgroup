@@ -1,6 +1,6 @@
 # BC International Group — website
 
-Static one-page website for BC International Group LLC in English (`/`) and Polish (`/pl/`).
+Static website for BC International Group LLC in English (`/`) and Polish (`/pl/`): a one-page landing page plus Terms and Conditions and Privacy Policy pages in both languages.
 It uses plain HTML, CSS and vanilla JavaScript, with no framework and no build step required to host it.
 
 ## Structure
@@ -8,6 +8,8 @@ It uses plain HTML, CSS and vanilla JavaScript, with no framework and no build s
 ```
 index.html            English page
 pl/index.html         Polish page
+terms/, privacy/      English legal pages
+pl/regulamin/, pl/polityka-prywatnosci/   Polish legal pages
 pl.html               Redirect from the old Polish URL to /pl/
 css/styles.css        All styles (self-hosted fonts, base layer, component classes)
 js/main.js            Mobile menu, contact dialog, stats counters, card animations, globe
@@ -26,7 +28,9 @@ robots.txt, sitemap.xml, site.webmanifest
    The script then POSTs the fields (`name`, `company`, `email`, `message`) and shows the thank-you screen.
 3. **Placeholders:** replace `[LICENSE NO.]` / `[NR LICENCJI]` with the dealer license number.
 4. **Social links:** Facebook, Instagram and LinkedIn links in the footer still point to `#`.
-5. **Open Graph image:** `assets/og-image.png` (1200×630) is a screenshot of the hero; replace it with a designed card if you have one.
+5. **Legal pages:** the Terms and Conditions and Privacy Policy are drafts. Have them reviewed by a lawyer, and update the “Last updated” date when they change.
+   If you add analytics, cookies or a form provider, describe them in the Privacy Policy.
+6. **Open Graph image:** `assets/og-image.png` (1200×630) is a screenshot of the hero; replace it with a designed card if you have one.
 
 ## Notes
 
