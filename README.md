@@ -27,10 +27,9 @@ robots.txt, sitemap.xml, site.webmanifest
    Put a form endpoint (for example from Formspree) in `data-endpoint=""` on `<form class="pop-f">` in both pages.
    The script then POSTs the fields (`name`, `company`, `email`, `message`) and shows the thank-you screen.
 3. **Placeholders:** replace `[LICENSE NO.]` / `[NR LICENCJI]` with the dealer license number.
-4. **Social links:** Facebook, Instagram and LinkedIn links in the footer still point to `#`.
-5. **Legal pages:** the Terms and Conditions and Privacy Policy are drafts. Have them reviewed by a lawyer, and update the “Last updated” date when they change.
+4. **Legal pages:** the Terms and Conditions and Privacy Policy are drafts. Have them reviewed by a lawyer, and update the “Last updated” date when they change.
    If you add analytics, cookies or a form provider, describe them in the Privacy Policy.
-6. **Open Graph image:** `assets/og-image.png` (1200×630) is a screenshot of the hero; replace it with a designed card if you have one.
+5. **Open Graph image:** `assets/og-image.png` (1200×630) is a screenshot of the hero; replace it with a designed card if you have one.
 
 ## Notes
 
