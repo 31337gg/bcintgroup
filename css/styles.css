@@ -321,8 +321,8 @@ p.hero-3,p.hero-6,p.trust-8,p.services-6,p.why-5,p.why-8,p.faq-2,p.faq-4,p.cta-6
 .cta-18{color:#0E1726}
 .cta-19{color:#4B5565}
 .cta-20{display:flex;gap:14px}
-.cta-21{border-top:1px solid #E3E8EF;padding-top:24px;font-size:13px;color:#64748B;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
-.cta-22{display:flex;gap:20px}
+.cta-21{border-top:1px solid #E3E8EF;padding-top:24px;font-size:13px;color:#64748B;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;justify-content:space-between}
+.cta-22{display:flex;align-items:center;gap:20px}
 .cta-23{margin:0 0 8px;font-size:15px;line-height:1.55;color:#4B5565}
 .cta-24{justify-content:center;margin-top:6px}
 .cta-25{margin:0;font-size:13px;color:#64748B;text-align:center}
