@@ -1,0 +1,20 @@
+{
+  "name": "BC International Group",
+  "short_name": "BC Group",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#F5F7FA",
+  "theme_color": "#F5F7FA",
+  "icons": [
+    {
+      "src": "assets/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/favicon.png",
+      "sizes": "156x156",
+      "type": "image/png"
+    }
+  ]
+}
