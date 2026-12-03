@@ -140,11 +140,16 @@ p[style*="max-width"]{max-width:100%!important}
 .pop-c{padding:28px 20px!important}
 }
 @media (max-width:360px){.ui{zoom:.76}}
-.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.mq-t{display:flex;width:max-content;animation:mqMove 40s linear infinite;will-change:transform;backface-visibility:hidden}
-.mq-s{display:flex;align-items:center;gap:96px;padding-right:96px;flex:none}.mq-s .lgm{flex:none}
+.mq-t{display:flex;justify-content:center}
+.mq-s{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:15px 105px}.mq-s .lgm{flex:none}
+.mq-s+.mq-s{display:none}
 @keyframes mqMove{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
-@media (max-width:720px){.mq-s{gap:56px;padding-right:56px}.mq-t{animation-duration:16s}.mq-x{display:none!important}.mq{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}}
+@media (max-width:720px){
+.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-t{justify-content:flex-start;width:max-content;animation:mqMove 16s linear infinite;will-change:transform;backface-visibility:hidden}
+.mq-s,.mq-s+.mq-s{display:flex;flex-wrap:nowrap;flex:none;gap:56px;padding-right:56px}
+.mq-x,.mq-s+.mq-x{display:none!important}
+}
 @media (prefers-reduced-motion:reduce){.mq-t{animation:none}}
 </style>
 
